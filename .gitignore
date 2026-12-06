@@ -1,0 +1,25 @@
+# Compiled binaries
+*.exe
+*.out
+*.app
+*.o
+*.obj
+contact_manager
+
+# Runtime persistent data
+contacts.txt
+
+# Build directories
+build/
+bin/
+out/
+
+# Editor / IDE files
+.vscode/
+.vs/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
